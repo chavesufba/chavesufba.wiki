@@ -23,7 +23,18 @@ http://ubuntuhandbook.org/index.php/2015/01/install-openjdk-8-ubuntu-14-04-12-04
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 ## Maven
-O projeto utiliza o Maven para gerenciar o build e suas dependências. Para instalar, acesse o link https://maven.apache.org/install.html e siga as instruções.
+O projeto utiliza o Maven para gerenciar o build e suas dependências. 
+
+#### Instalando no Ubuntu
+```
+sudo apt-get update
+sudo apt-get install maven
+```
+
+#### Instalando no Windows
+Acesse o link https://maven.apache.org/install.html e siga as instruções.
+
+
 
 
 

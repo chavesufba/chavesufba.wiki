@@ -1,5 +1,18 @@
 Para trabalhar neste projeto é necessário instalar as dependências listadas abaixo:
 
+## Git
+Utilizamos o Git para versionar o projeto. Para verificar se o seu git está instalado basta executar no terminar `git --version` e a versão será apresentada.
+
+#### Instalando no Ubuntu
+
+```
+sudo apt-get update
+sudo apt-get install git
+```
+
+#### Instalando no Windows
+Basta baixar o executável em https://git-scm.com/download/win e seguir os passos.
+
 ## JDK 1.8
 A utilização do Spring Boot requer que o projeto utilize o Java 8.
 

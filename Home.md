@@ -1,4 +1,4 @@
-A gerência das chaves de laboratório é um processo manual e nada prático. Este projeto visa automatizar esse processo através de um sistema que utiliza uma API REST como Back-end e uma aplicação Front-End utilizando Angular.
+Até o momento, o gerenciamento das chaves das salas e laboratórios do Instituto de Matemática e Estatística (IME) da Universidade Federal da Bahia (UFBA) é um processo manual e nada prático. Este projeto visa automatizar este processo através de um sistema que utiliza uma API REST como Back-End e uma aplicação Front-End utilizando Angular.
 
 # Geral
 1. [Documento de Negócios](http://github.com/mmsdivino/chavesufba/wiki/Documento-de-Negocios)

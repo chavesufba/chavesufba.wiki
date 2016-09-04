@@ -2,6 +2,43 @@ Estamos na versão 1 da api e, portanto, a rota para qualquer recurso abaixo seg
 
 Quer testar as rotas? Use o [Postman](https://www.getpostman.com/)!
 
+
+## Instituto
+#### GET /institutes
+Lista todos os institutos.
+
+#### GET /institutes/{id}
+Apresenta o pavilhão com id denominado na request.
+
+#### POST /institutes
+Cria um novo instituto.
+
+```
+POST /institutes
+{
+  "name": "Instituto de Matemática"
+}
+```
+
+#### PUT /institutes/{id}
+Atualiza um instituto com base no id passado como parâmetro. No exemplo abaixo, atualizamos o nome do instituto que possui id 2
+
+```
+PUT /institutes/2
+{
+  "id": 6,
+  "name": "PAV VI"
+}
+```
+
+#### DELETE /pavilions/{id}
+Deleta um pavilhão com base no id passado como parâmetro.
+
+```
+DELETE /pavilions/2
+```
+
+
 ## Pavilhão
 #### GET /pavilions
 Lista todos os pavilhões.
@@ -14,13 +51,14 @@ Apresenta o pavilhão com id denominado na request.
 Cria um novo pavilhão.
 
 ```
+POST /pavilions
 {
   "name": "PAV VI"
 }
 ```
 
 #### PUT /pavilions/{id}
-Atualiza um pavilhão com base no id passado como parâmetro. No exemplo abaixo, atualizamos o nome do pavilhão com 
+Atualiza um pavilhão com base no id passado como parâmetro. No exemplo abaixo, atualizamos o nome do pavilhão que possui id 6.
 
 ```
 PUT /pavilions/6
@@ -48,6 +86,7 @@ Apresenta a sala com id passado como parâmetro.
 Cria um novo pavilhão.
 
 ```
+POST /rooms
 {
   "number": "301",
   "capacity": 30,
@@ -64,7 +103,6 @@ Atualiza uma sala com base no id passado passado como parâmetro. No exemplo aba
 
 ```
 PUT /rooms/5
-
 {
   "number": 301,
   "capacity": 400,

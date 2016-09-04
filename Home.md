@@ -1,4 +1,4 @@
-Até o momento, o gerenciamento das chaves das salas e laboratórios do Instituto de Matemática e Estatística (IME) da Universidade Federal da Bahia (UFBA) é um processo manual e nada prático. Este projeto visa automatizar este processo através de um sistema que utiliza uma API REST como Back-End e uma aplicação Front-End utilizando Angular.
+Até o momento, o gerenciamento das chaves das salas e laboratórios do Instituto de Matemática e Estatística (IME) da Universidade Federal da Bahia (UFBA) é um processo manual e nada prático. Este projeto visa automatizar este processo através de um sistema que utiliza uma API REST como Back-End e uma aplicação Front-End.
 
 # Geral
 1. [Documento de Negócios](http://github.com/mmsdivino/chavesufba/wiki/Documento-de-Negocios)

@@ -5,7 +5,7 @@ Estamos na versão 1 da api e, portanto, a rota para qualquer recurso abaixo seg
 Lista todos os pavilhões.
 
 #### GET /pavilions/{id}
-Lista o pavilhão com id denominado na request.
+Apresenta o pavilhão com id denominado na request.
 
 #### POST /pavilions
 
@@ -36,4 +36,51 @@ Deleta um pavilhão com base no id passado no corpo do Json.
   "id": 7
 }
 ```
+
+## Sala
+#### GET /rooms
+Lista todas as salas.
+
+#### GET /rooms/{id}
+Apresenta a sala com id denominado na request.
+
+#### POST /rooms
+Cria um novo pavilhão.
+
+```
+{
+  "number": "301",
+  "capacity": 30,
+  "pavilion": {
+    "id": 1
+  },
+  "roomType": "R"
+}
+```
+
+
+#### PUT /rooms
+Atualiza uma sala com base no id passado no corpo do Json. No exemplo abaixo, atualizamos a capacidade da sala para 400.
+
+```
+{
+  "id": 5,
+  "number": 301,
+  "capacity": 400,
+  "pavilion": {
+    "id": 1
+  },
+  "roomType": "R"
+}
+```
+
+#### DELETE /rooms
+Deleta uma sala com base no id passado no corpo do Json.
+
+```
+{
+  "id": 5
+}
+```
+
 

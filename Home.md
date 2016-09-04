@@ -11,4 +11,6 @@ Até o momento, o gerenciamento das chaves das salas e laboratórios do Institut
 2. [Padrão de Codificação]()
 3. [Workflow de Desenvolvimento]()
 4. [Documentação da API REST](http://github.com/mmsdivino/chavesufba/wiki/Documenta%C3%A7%C3%A3o-da-API-REST)
+  1. teste
+  2. teste 2
 

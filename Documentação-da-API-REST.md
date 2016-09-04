@@ -34,10 +34,7 @@ PUT /pavilions/6
 Deleta um pavilhão com base no id passado como parâmetro.
 
 ```
-DELETE /pavilions/6
-{
-  "id": 7
-}
+DELETE /pavilions/2
 ```
 
 ## Sala
@@ -82,10 +79,7 @@ PUT /rooms/5
 Deleta uma sala com base no id passado como parâmetro.
 
 ```
-PUT /rooms/5
-{
-  "id": 5
-}
+DELETE /rooms/5
 ```
 
 

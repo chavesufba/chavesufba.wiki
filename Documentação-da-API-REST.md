@@ -19,7 +19,7 @@ Cria um novo pavilhão.
 
 
 #### PUT /pavilions
-Atualiza um pavilhão com base no id passado. No exemplo abaixo, atualizamos o nome do pavilhão com 
+Atualiza um pavilhão com base no id passado no corpo do Json. No exemplo abaixo, atualizamos o nome do pavilhão com 
 
 ```
 {
@@ -27,3 +27,13 @@ Atualiza um pavilhão com base no id passado. No exemplo abaixo, atualizamos o n
   "name": "PAV VI"
 }
 ```
+
+#### DELETE /pavilions
+Deleta um pavilhão com base no id passado no corpo do Json.
+
+```
+{
+  "id": 7
+}
+```
+

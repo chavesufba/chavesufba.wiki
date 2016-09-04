@@ -1,5 +1,7 @@
 Estamos na versão 1 da api e, portanto, a rota para qualquer recurso abaixo segue o padrão `/api/v1/<recurso>`. Exemplo: `/api/v1/pavilions` lista todos os pavilhões.
 
+Quer testar as rotas? Use o [Postman](https://www.getpostman.com/)!
+
 ## Pavilhão
 #### GET /pavilions
 Lista todos os pavilhões.
@@ -17,19 +19,19 @@ Cria um novo pavilhão.
 }
 ```
 
-
-#### PUT /pavilions
-Atualiza um pavilhão com base no id passado no corpo do Json. No exemplo abaixo, atualizamos o nome do pavilhão com 
+#### PUT /pavilions/{id}
+Atualiza um pavilhão com base no id passado como parâmetro. No exemplo abaixo, atualizamos o nome do pavilhão com 
 
 ```
+PUT /pavilions/6
 {
   "id": 6,
   "name": "PAV VI"
 }
 ```
 
-#### DELETE /pavilions
-Deleta um pavilhão com base no id passado no corpo do Json.
+#### DELETE /pavilions/{id}
+Deleta um pavilhão com base no id passado como parâmetro.
 
 ```
 {
@@ -42,7 +44,7 @@ Deleta um pavilhão com base no id passado no corpo do Json.
 Lista todas as salas.
 
 #### GET /rooms/{id}
-Apresenta a sala com id denominado na request.
+Apresenta a sala com id passado como parâmetro.
 
 #### POST /rooms
 Cria um novo pavilhão.
@@ -59,12 +61,13 @@ Cria um novo pavilhão.
 ```
 
 
-#### PUT /rooms
-Atualiza uma sala com base no id passado no corpo do Json. No exemplo abaixo, atualizamos a capacidade da sala para 400.
+#### PUT /rooms/{id}
+Atualiza uma sala com base no id passado passado como parâmetro. No exemplo abaixo, atualizamos a capacidade da sala para 400.
 
 ```
+PUT /rooms/5
+
 {
-  "id": 5,
   "number": 301,
   "capacity": 400,
   "pavilion": {
@@ -74,8 +77,8 @@ Atualiza uma sala com base no id passado no corpo do Json. No exemplo abaixo, at
 }
 ```
 
-#### DELETE /rooms
-Deleta uma sala com base no id passado no corpo do Json.
+#### DELETE /rooms/{id}
+Deleta uma sala com base no id passado como parâmetro.
 
 ```
 {

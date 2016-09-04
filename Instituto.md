@@ -21,7 +21,6 @@ Atualiza um instituto com base no id passado como parâmetro. No exemplo abaixo,
 ```
 PUT /institutes/2
 {
-  "id": 6,
   "name": "PAV VI"
 }
 ```

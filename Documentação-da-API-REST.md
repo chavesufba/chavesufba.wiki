@@ -1,11 +1,11 @@
 ## Pavilhão
-##### GET /pavilions
+#### GET /pavilions
 Lista todos os pavilhões.
 
-##### GET /pavilions/{id}
+#### GET /pavilions/{id}
 Lista o pavilhão com id denominado na request.
 
-##### POST /pavilions
+#### POST /pavilions
 
 Cria um novo pavilhão.
 
@@ -16,7 +16,7 @@ Cria um novo pavilhão.
 ```
 
 
-##### PUT /pavilions
+#### PUT /pavilions
 Atualiza um pavilhão com base no id passado. No exemplo abaixo, atualizamos o nome do pavilhão com 
 
 ```

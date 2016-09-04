@@ -1,3 +1,5 @@
+Estamos na versão 1 da api e, portanto, a rota para qualquer recurso abaixo segue o padrão `/api/v1/<recurso>`. Exemplo: `/api/v1/pavilions` lista todos os pavilhões.
+
 ## Pavilhão
 #### GET /pavilions
 Lista todos os pavilhões.

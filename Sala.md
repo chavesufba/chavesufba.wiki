@@ -1,11 +1,10 @@
-## Sala
-#### GET /rooms
+### GET /rooms
 Lista todas as salas.
 
-#### GET /rooms/{id}
+### GET /rooms/{id}
 Apresenta a sala com id passado como parâmetro.
 
-#### POST /rooms
+### POST /rooms
 Cria um novo pavilhão.
 
 ```
@@ -21,7 +20,7 @@ POST /rooms
 ```
 
 
-#### PUT /rooms/{id}
+### PUT /rooms/{id}
 Atualiza uma sala com base no id passado passado como parâmetro. No exemplo abaixo, atualizamos a capacidade da sala para 400.
 
 ```
@@ -36,7 +35,7 @@ PUT /rooms/5
 }
 ```
 
-#### DELETE /rooms/{id}
+### DELETE /rooms/{id}
 Deleta uma sala com base no id passado como parâmetro.
 
 ```

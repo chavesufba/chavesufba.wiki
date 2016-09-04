@@ -21,7 +21,6 @@ Atualiza um pavilhão com base no id passado como parâmetro. No exemplo abaixo,
 ```
 PUT /pavilions/6
 {
-  "id": 6,
   "name": "PAV VI"
 }
 ```

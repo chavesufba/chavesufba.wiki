@@ -13,7 +13,8 @@ Até o momento, o gerenciamento das chaves das salas e laboratórios do Institut
 4. [Documentação da API REST](http://github.com/mmsdivino/chavesufba/wiki/Documenta%C3%A7%C3%A3o-da-API-REST)
   1. [Instituto](http://github.com/mmsdivino/chavesufba/wiki/Instituto)
   2. [Departamento](http://github.com/mmsdivino/chavesufba/wiki/Departamento)
-  3. [Pavilhão](http://github.com/mmsdivino/chavesufba/wiki/Pavilh%C3%A3o)
-  4. [Sala](http://github.com/mmsdivino/chavesufba/wiki/Sala)
+  3. [Curso](http://github.com/mmsdivino/chavesufba/wiki/Curso)
+  4. [Pavilhão](http://github.com/mmsdivino/chavesufba/wiki/Pavilh%C3%A3o)
+  5. [Sala](http://github.com/mmsdivino/chavesufba/wiki/Sala)
 
 

@@ -16,5 +16,6 @@ Até o momento, o gerenciamento das chaves das salas e laboratórios do Institut
   3. [Curso](http://github.com/mmsdivino/chavesufba/wiki/Curso)
   4. [Pavilhão](http://github.com/mmsdivino/chavesufba/wiki/Pavilh%C3%A3o)
   5. [Sala](http://github.com/mmsdivino/chavesufba/wiki/Sala)
+  6. [Pessoa](https://github.com/mmsdivino/chavesufba/wiki/Pessoa)
 
 

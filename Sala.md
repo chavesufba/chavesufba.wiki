@@ -12,6 +12,7 @@ POST /rooms
 {
   "number": "301",
   "capacity": 30,
+  "equipmentDescription": "20 computadores, 1 projetor, 2 caixas de som", 
   "pavilion": {
     "id": 1
   },
@@ -28,6 +29,7 @@ PUT /rooms/5
 {
   "number": 301,
   "capacity": 400,
+  "equipmentDescription": "20 computadores, 1 projetor, 2 caixas de som",
   "pavilion": {
     "id": 1
   },

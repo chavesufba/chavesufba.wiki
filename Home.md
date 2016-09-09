@@ -17,10 +17,10 @@ Até o momento, o gerenciamento das chaves das salas e laboratórios do Institut
   4. [Pavilhão](http://github.com/mmsdivino/chavesufba/wiki/Pavilh%C3%A3o)
   5. [Sala](http://github.com/mmsdivino/chavesufba/wiki/Sala)
   6. [Pessoa](https://github.com/mmsdivino/chavesufba/wiki/Pessoa)
-  7. [Locação](https://github.com/mmsdivino/chavesufba/wiki/Loca%C3%A7%C3%A3o)
-  8. [Tipo de Usuário](https://github.com/mmsdivino/chavesufba/wiki/Tipo-de-Usu%C3%A1rio)
-  9. [Aluno](https://github.com/mmsdivino/chavesufba/wiki/Aluno)
-  10. [Técnico](https://github.com/mmsdivino/chavesufba/wiki/T%C3%A9cnico)
-  11. [Professor](https://github.com/mmsdivino/chavesufba/wiki/Professor)
-
+  7. [Aluno](https://github.com/mmsdivino/chavesufba/wiki/Aluno)
+  8. [Técnico](https://github.com/mmsdivino/chavesufba/wiki/T%C3%A9cnico)
+  9. [Professor](https://github.com/mmsdivino/chavesufba/wiki/Professor)
+  10. [Tipo de Usuário](https://github.com/mmsdivino/chavesufba/wiki/Tipo-de-Usu%C3%A1rio)
+  11. [Locação](https://github.com/mmsdivino/chavesufba/wiki/Loca%C3%A7%C3%A3o)
+  12. [Reserva] (https://github.com/mmsdivino/chavesufba/wiki/Reserva)
 

@@ -18,7 +18,7 @@ POST /departments
 ```
 
 ### PUT /departments/{id}
-Atualiza um departamento com base no id passado passado como parâmetro. No exemplo abaixo, atualizamos o nome do departamento para "Departamento de Humanas".
+Atualiza um departamento com base no id passado como parâmetro. No exemplo abaixo, atualizamos o nome do departamento para "Departamento de Humanas".
 
 ```
 PUT /departments/5

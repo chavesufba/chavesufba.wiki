@@ -18,5 +18,4 @@ Existe também uma região ativa de impressão no monitor, onde é definida a á
 
 ![](http://www.embarcados.com.br/wp-content/uploads/2015/10/controlador-vga-frame-vga.png)
 
-Caso a sincronia dos sinais de controle e de eração de cores não esteja rigorosamente compatível, a imagem será
-rejeitada pelo monitor e será, provavelmente, demonstrada uma imagem "chuviscada".
+Caso a sincronia dos sinais de controle e de eração de cores não esteja rigorosamente compatível, a imagem será rejeitada pelo monitor e será, provavelmente, demonstrada uma imagem "chuviscada".

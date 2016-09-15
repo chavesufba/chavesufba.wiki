@@ -24,3 +24,8 @@ Até o momento, o gerenciamento das chaves das salas e laboratórios do Institut
   11. [Locação](https://github.com/mmsdivino/chavesufba/wiki/Loca%C3%A7%C3%A3o)
   12. [Reserva] (https://github.com/mmsdivino/chavesufba/wiki/Reserva)
 
+# Arduino
+1. [Funcionamento da Porta VGA](http://github.com/mmsdivino/chavesufba/wiki/Funcionamento-da-Porta-VGA)
+2. [Utilizar a Porta VGA com o Arduino UNO](http://github.com/mmsdivino/chavesufba/wiki/Utilizar-a-Porta-VGA-com-o-Arduino-UNO)
+3. [Acessar o MySQL com o Arduino](http://github.com/mmsdivino/chavesufba/wiki/MySQL-Arduino)
+4. [Problemas Encontrados](http://github.com/mmsdivino/chavesufba/wiki/Problemas-Encontrados)

@@ -1,6 +1,7 @@
 ### Acessar o MySQL com o Arduino
 
 1- Foi criado um Banco no Mysql chamado “bancoarduino”
+
 2- Foi criado um tabela no banco chamado “tabelaarduino”, com os seguintes atributos:
 ```
 	id, evento, valor1, valor2, valor3

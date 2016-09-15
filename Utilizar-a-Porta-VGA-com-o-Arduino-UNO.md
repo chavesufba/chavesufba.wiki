@@ -7,8 +7,8 @@ O monitor utilizado foi um monitor LCD e o modelo da placa do Arduino foi o Ardu
 
 Os principais tutoriais utilizados foram:
 
-http://www.gammon.com.au/forum/?id=11608
-http://labdegaragem.com/profiles/blogs/gerando-sinal-vga-colorido-com-arduino-completo
+* http://www.gammon.com.au/forum/?id=11608
+* http://labdegaragem.com/profiles/blogs/gerando-sinal-vga-colorido-com-arduino-completo
 
 Segue abaixo o esquemático e uma imagem do circuito real:
 

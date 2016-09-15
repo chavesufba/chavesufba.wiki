@@ -10,12 +10,12 @@ Em resumo, a saída VGA é analógica, ou seja, as informações enviadas para a
 
 Os demais pinos são todos aterrado (GND).
 
-![](http://4.bp.blogspot.com/-NFnzNe4atzs/UbjWY1Xy2OI/AAAAAAAAAng/kAYEUDpVDsY/s1600/Pinagem+VGA+DB15.jpg)
+![](https://trello-attachments.s3.amazonaws.com/57ae47f3db990daf1dd1f5e1/484x463/0c408fca431a70e9ef2b516c01c53d7b/vga.gif)
 
 A impressão dos pixels é feita seguindo a ordem da esquerda para a direita e de cima para baixo.
 
 Existe também uma região ativa de impressão no monitor, onde é definida a área onde será impressa a imagem em si. Na geração de uma imagem de 640X480, a qual será a região ativa, existem alguns intervalos de pixels antes do início da impressão na esquerda e ao fim da impressão na direita. Este intervalo será de 48 pulsos de clock no primeiro caso (front porch) e de 16 pulsos de clock no segundo (back porch). Sendo que a cada pulso de clock um pixel é impresso. Estes intervalos servem para dar tempo ao processamento dos dados a serem impressos na região ativa.
 
-![](http://www.embarcados.com.br/wp-content/uploads/2015/10/controlador-vga-frame-vga.png)
+![](https://trello-attachments.s3.amazonaws.com/57ae47f3db990daf1dd1f5e1/907x707/e0014ba238a5eea62518beaa11be3173/signal_timing_diagram.jpg)
 
 Caso a sincronia dos sinais de controle e de eração de cores não esteja rigorosamente compatível, a imagem será rejeitada pelo monitor e será, provavelmente, demonstrada uma imagem "chuviscada".

@@ -10,7 +10,7 @@ Em resumo, a saída VGA é analógica, ou seja, as informações enviadas para a
 
 Os demais pinos são todos aterrado (GND).
 
-![](http://api.ning.com/files/rdpZ-oh*YzuUcIU0tByyI*GNb7-d6iPoA0HC5UUMQkPqVhGIpkjuxahHssCPjLNUctBcunCYrk4JK8zE-uIGFFwSFOnRjONj/vga.gif)
+![](http://4.bp.blogspot.com/-NFnzNe4atzs/UbjWY1Xy2OI/AAAAAAAAAng/kAYEUDpVDsY/s1600/Pinagem+VGA+DB15.jpg)
 
 A impressão dos pixels é feita seguindo a ordem da esquerda para a direita e de cima para baixo.
 

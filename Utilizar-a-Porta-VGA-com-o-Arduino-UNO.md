@@ -14,7 +14,7 @@ Segue abaixo o esquemático e uma imagem do circuito real:
 
 ![](https://trello-attachments.s3.amazonaws.com/57ae4601de31bd4269cddf90/1002x644/8fc1a6d53319c98d8947dac076cf8c61/circuito-desenho.PNG.png)
 
-![](https://trello-attachments.s3.amazonaws.com/57ae4601de31bd4269cddf90/576x1024/fa41688d3cb63a5b9f8f69de4e085519/img_20160907_203015307_1024.jpg)
+![](https://trello-attachments.s3.amazonaws.com/57ae4601de31bd4269cddf90/461x553/5a130d85fed847fccc0b8f3f54334da4/circuito.jpg)
 
 Segue abaixo o código utilizado como testes:
 ```

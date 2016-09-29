@@ -4,9 +4,8 @@ Neste banco de dados, foram criadas as tabelas de acordo com o [Dicionário de D
 
 O banco de dados é aberto a todos que possuam os dados de login (abaixo), desta forma, faz-se necessário o cuidado de quem for realizar alguma alteração na estrutura do mesmo:
 
-Usuário: chavesufba
-
-Senha: chavesufba
+* Usuário: chavesufba
+* Senha: chavesufba
 
 
 Segue abaixo um exemplo em JAVA de como efetuar o acesso ao banco de dados, onde temos que o acesso é feito através do caminho "db4free.net:3306/chavesufba", informando o usuário e senha descritos acima:

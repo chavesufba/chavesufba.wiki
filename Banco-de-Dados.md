@@ -1,5 +1,3 @@
-### Banco de Dados
-
 Foi criado o servidor online para utilização do banco de dados MySQL na base de dados db4free ([db4free.net](db4free.net)).
 
 Neste banco de dados, foram criadas as tabelas de acordo com o [Dicionário de Dados](https://docs.google.com/spreadsheets/d/1jAC00l-tS4M5OZiGwjJ2_G_loXDT37YZGH52boQe-Ho/edit#gid=0), sendo que, no momento, ainda não foram criadas todas as tabelas contidas no documento.

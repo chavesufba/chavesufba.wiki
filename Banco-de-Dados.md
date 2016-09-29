@@ -5,6 +5,7 @@ Neste banco de dados, foram criadas as tabelas de acordo com o [Dicionário de D
 O banco de dados é aberto a todos que possuam os dados de login (abaixo), desta forma, faz-se necessário o cuidado de quem for realizar alguma alteração na estrutura do mesmo:
 
 Usuário: chavesufba
+
 Senha: chavesufba
 
 
